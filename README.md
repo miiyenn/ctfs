@@ -1,6 +1,6 @@
 # Intro I suppose
 
-hi, i'm miiyen, a ctf player who's played with my friends elio, estrogen(larp), muong fanclub and like many more teams
+hi, i'm miiyen, a ctf player who's played with my friends in elio, estrogen(larp), muong fanclub and like many more teams
 
 i started ctf in late 2025 and i currently main crypto, although i have dabbled in forens and very basic pwn
 
